@@ -1,7 +1,7 @@
 # Teach me how to make pizza using an air fryer.
 
 
-Certainly! Making pizza in an air fryer is a quick and convenient way to enjoy a crispy crust and perfectly melted cheese. Here's a simple recipe for making air fryer pizza:
+## Certainly! Making pizza in an air fryer is a quick and convenient way to enjoy a crispy crust and perfectly melted cheese. Here's a simple recipe for making air fryer pizza:
 
 **Ingredients:**
 
