@@ -1,0 +1,13 @@
+## [Introduction to Help Desk Support Roles](https://www.pearsonitcertification.com/articles/article.aspx?p=2260779&seqNum=5)
+
+### What role does the help desk professional play within an organization, particularly in relation to customers?
+- The help desk professional is the first person they meet from the customer and they base their judgement on the entire organization based on their interactions with the help desk professional
+
+### The article differentiates between hard and soft skills. In your culture or community, are there specific skills that are highly valued? How do they compare to the skills mentioned in the article?
+-
+
+### Why have security skills become more important in recent years for help desk technicians?
+-
+
+### How do writing skills and critical thinking skills play a vital role in the work of help desk technicians?
+-
