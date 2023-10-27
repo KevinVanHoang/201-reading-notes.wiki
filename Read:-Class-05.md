@@ -1,7 +1,7 @@
 # [Professor Messer: Microsoft Command Line Tools – CompTIA A+ 220-1002 – 1.4](https://www.professormesser.com/free-a-plus-training/220-1002/microsoft-command-line-tools/)
 
 ### How can you list the files in the current directory using the command prompt?
-* Using the `dir` command
+* Using the `dir` command.
 
 ### How might the “sfc” command and the “gpupdate” command help in troubleshooting on Windows?
 * The System File Checker also called 'sfc' is a command that scans through all the  files to locate any that may be damaged and repairs them.
